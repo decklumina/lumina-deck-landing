@@ -336,7 +336,11 @@ export default function HomePage() {
       <footer>
         <Brand footer />
         <p><strong>Lumina Deck</strong><br /><em>Esquecer é uma escolha.</em></p>
-        <div><a href="mailto:contato@luminadeck.com.br">Contato</a><a href="/dashboard/">Entrar</a><span>© 2026 Lumina Deck</span></div>
+        <div>
+          <a href="mailto:contato@luminadeck.com.br">Contato</a>
+          <a href="/dashboard/">Entrar</a>
+          <span>© 2026 LUMINA DECK SERVICOS LTDA<br />CNPJ 70.105.773/0001-18</span>
+        </div>
       </footer>
     </>
   );
